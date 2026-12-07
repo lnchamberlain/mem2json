@@ -1,0 +1,15 @@
+# memory captures, kernels, reference ISFs
+test-data/
+*.mem
+*.lime
+*.raw
+*.vmem
+
+# generated ISFs and test runs
+symbols/
+testing/vol-runs/
+/*.json
+/*.json.xz
+
+# build output
+/mem2json
